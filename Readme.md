@@ -27,18 +27,6 @@ You can run it on Windows computers.
 
 - Install PyQt5. pip install PyQt5
 
-### Linux/Mac
-
-- Install clamav
-
-- Configure clamav according clamav instructions
-
-- Install python3.9 or greater
-
-- Install PyQt5. pip install PyQt5
-
-- Make sure you have installed pkexec
-
 To run the application run the anti-solution.py script
 
 ```bash
