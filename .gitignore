@@ -1,2 +1,7 @@
 .idea
 __pycache__
+build/
+dist/
+*.pyc
+clamav/
+clamav_runtime/

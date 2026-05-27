@@ -1,6 +1,6 @@
-# ClamGuard
+# anti-solution
 
-ClamGuard is a python3 GUI for the famous antivirus ClamAV.
+anti-solution is a python3 GUI antivirus solution powered by ClamAV.
 
 You can run it on Windows, Linux and Mac computers.
 
@@ -46,8 +46,8 @@ You can run it on Windows, Linux and Mac computers.
 
 - Make sure you have installed pkexec
 
-To run the application run the ClamGuard.py script
+To run the application run the anti-solution.py script
 
 ```bash
-python3.9 ClamGuard.py
+python3.9 anti-solution.py
 ```

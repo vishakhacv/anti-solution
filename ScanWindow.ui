@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>757</width>
-    <height>423</height>
+    <width>820</width>
+    <height>520</height>
    </rect>
   </property>
   <property name="sizePolicy">
@@ -18,14 +18,14 @@
   </property>
   <property name="minimumSize">
    <size>
-    <width>757</width>
-    <height>423</height>
+    <width>820</width>
+    <height>520</height>
    </size>
   </property>
   <property name="maximumSize">
    <size>
-    <width>757</width>
-    <height>423</height>
+    <width>820</width>
+    <height>520</height>
    </size>
   </property>
   <property name="windowTitle">
@@ -36,13 +36,75 @@
     <normaloff>:/clamguard/Gerald-G-Clam-Security-Guard-ico32x32.png</normaloff>:/clamguard/Gerald-G-Clam-Security-Guard-ico32x32.png</iconset>
   </property>
   <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="lblScanTitle">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>10</y>
+      <width>801</width>
+      <height>28</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="text">
+     <string>Ready to scan</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="lblScanStatus">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>43</y>
+      <width>801</width>
+      <height>24</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Choose a scan from the main window.</string>
+    </property>
+   </widget>
+   <widget class="QProgressBar" name="progressScan">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>74</y>
+      <width>801</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="value">
+     <number>0</number>
+    </property>
+   </widget>
+   <widget class="QLabel" name="lblScanSummary">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>106</y>
+      <width>801</width>
+      <height>76</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Results will appear here after the scan finishes.</string>
+    </property>
+    <property name="wordWrap">
+     <bool>true</bool>
+    </property>
+   </widget>
    <widget class="QTextEdit" name="txtScan">
     <property name="geometry">
      <rect>
       <x>10</x>
-      <y>30</y>
-      <width>741</width>
-      <height>341</height>
+      <y>210</y>
+      <width>801</width>
+      <height>251</height>
      </rect>
     </property>
    </widget>
@@ -50,20 +112,20 @@
     <property name="geometry">
      <rect>
       <x>10</x>
-      <y>10</y>
-      <width>54</width>
+      <y>188</y>
+      <width>151</width>
       <height>17</height>
      </rect>
     </property>
     <property name="text">
-     <string>Output</string>
+     <string>Technical details</string>
     </property>
    </widget>
    <widget class="QPushButton" name="btnCancelScan">
     <property name="geometry">
      <rect>
-      <x>280</x>
-      <y>380</y>
+      <x>300</x>
+      <y>475</y>
       <width>121</width>
       <height>29</height>
      </rect>
@@ -75,8 +137,8 @@
    <widget class="QPushButton" name="btnClose">
     <property name="geometry">
      <rect>
-      <x>410</x>
-      <y>380</y>
+      <x>430</x>
+      <y>475</y>
       <width>87</width>
       <height>29</height>
      </rect>
