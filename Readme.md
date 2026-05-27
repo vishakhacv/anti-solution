@@ -2,19 +2,12 @@
 
 anti-solution is a python3 GUI antivirus solution powered by ClamAV.
 
-You can run it on Windows, Linux and Mac computers.
+You can run it on Windows computers.
 
 ## Screenshots
 
-![screen1](webimages/screen1linux.png)
+![screen2](webimages/screen1.png)
 
-![screen2](webimages/screen1win.png)
-
-![screen2](webimages/screen2win.png)
-
-![screen4](webimages/screen3win.png)
-
-![screen5](webimages/screen4win.png)
 
 ## Requirements
 
@@ -49,5 +42,5 @@ You can run it on Windows, Linux and Mac computers.
 To run the application run the anti-solution.py script
 
 ```bash
-python3.9 anti-solution.py
+python anti-solution.py
 ```
